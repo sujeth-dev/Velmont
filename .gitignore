@@ -1,0 +1,14 @@
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Office lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Editor/temp
+*.tmp
+*.crdownload
+*.partial
