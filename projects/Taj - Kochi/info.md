@@ -1,17 +1,23 @@
-# Taj - Kochi (Taj CIAL)
+# Taj - Kochi (Taj MALABAR — Willingdon Island)
 
-- **SL No (source sheet):** 7
+> ⚠️ **Label corrected (2026-07-05).** This folder was previously titled "Taj CIAL", but the
+> images it holds (Mattancherry Bar, Pepper Restaurant, plunge-pool suite) are all **Taj Malabar
+> Resort & Spa** spaces, not the airport hotel. These images are already live on the website under
+> the slug `taj-malabar-kochi`. **Taj CIAL is a separate property** (Excel SL #7) that still needs
+> its own airport-hotel images — see `taj-cial-kochi` in `_images-needed.md`.
+
 - **Category:** Hotel
-- **Client:** IHCL (Taj Hotels) in partnership with Cochin International Airport Ltd. (CIAL)
-- **Full name:** Taj Cochin International Airport, Nedumbassery
-- **Location:** Kochi, Kerala, India
-- **Year:** 2024-25
-- **Status:** Completed
+- **Client:** IHCL (Taj Hotels)
+- **Full name:** Taj Malabar Resort & Spa, Cochin
+- **Location:** Willingdon Island, Kochi, Kerala, India
+- **Year:** 2024 (year-long renovation)
+- **Status:** Completed · **LIVE on website** (`taj-malabar-kochi`)
 
 ## About
 
-111-key 5-star airport hotel adjacent to Cochin International Airport, integrating contemporary design with Kerala's artistic heritage. Includes 5,000+ sq ft banquet space, J Wellness Circle spa, indoor pool, and Pan-Asian dining (Vista, Nonya).
+90-year-old heritage property on the tip of Willingdon Island, overlooking Kochi Harbour. 82 rooms
+and 11 suites (93 keys). Confirmed spaces: Pepper Restaurant, Mattancherry Bar, plunge-pool suites.
 
 ## Tags
 
-hotel, airport, luxury, hospitality, IHCL
+hotel, heritage, luxury, hospitality, IHCL
