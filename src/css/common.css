@@ -103,6 +103,12 @@
   color: var(--vblack);
 }
 
+/* The "+" is set in Cormorant, never The Seasons: trial builds of The Seasons
+   (installed locally on some Macs) draw "+" as a "DEMO" watermark glyph. */
+.vm-stats__plus {
+  font-family: var(--serif);
+}
+
 .vm-stats__label {
   font-family: var(--body);
   font-weight: 600;
