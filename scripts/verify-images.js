@@ -59,7 +59,11 @@ async function main() {
   // Facility
   for (const file of await listImages(SRC_FACILITY)) {
     const base = path.basename(file, path.extname(file));
-    await checkPair(path.join(SRC_FACILITY, file), path.join(OUT_FACILITY, base + '.webp'), missing);
+    await checkPair(
+      path.join(SRC_FACILITY, file),
+      path.join(OUT_FACILITY, base + '.webp'),
+      missing,
+    );
   }
 
   // Logos (only the two the site actually uses)
@@ -71,11 +75,15 @@ async function main() {
   }
 
   if (missing.length) {
-    console.error('[verify-images] Missing optimised outputs for ' + missing.length + ' source image(s):');
+    console.error(
+      '[verify-images] Missing optimised outputs for ' + missing.length + ' source image(s):',
+    );
     for (const m of missing) {
       console.error('  ' + m.src + '  ->  missing ' + m.gaps.join(', '));
     }
-    console.error('\nRun `npm run optimize-images` and commit the generated files under public/assets.');
+    console.error(
+      '\nRun `npm run optimize-images` and commit the generated files under public/assets.',
+    );
     process.exit(1);
   }
 
